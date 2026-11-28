@@ -1,6 +1,6 @@
 # Dave Hub UI Library
 
-A tabbed Roblox UI library, based on the Aztup Hub UI library and patched to run without Synapse, as a single file (`library.lua`).
+A tabbed Roblox UI library, based on the Aztup Hub UI library.
 
 ## Loading
 
